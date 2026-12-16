@@ -1,0 +1,66 @@
+{
+  "settings": {
+    "model": "Qwen3-14B",
+    "model_path": "../Qwen3-14B",
+    "add_subjective": false,
+    "add_objective": true,
+    "temperature": 0.6,
+    "seed": [
+      0
+    ],
+    "interval": "2w",
+    "window_days": 14,
+    "prompting_strategy": "Statistical Summary",
+    "participant_id": "p15"
+  },
+  "initial_prompt": {
+    "role": "system",
+    "prompt": "You are a personalized healthcare agent trained to predict stress score which ranges from 1 to 5 based on physiological data and user information."
+  },
+  "responses": [
+    [
+      {
+        "response": {
+          "predicted_day": "2019-11-14",
+          "window_start": "2019-11-01",
+          "seed": 0,
+          "created_at": "2026-12-08T04:04:04.769116+00:00",
+          "prompt": "Given the user's profile as age: {54}-year-old, sex: {male} and height: {180} cm\n\nThe recorded data from the past 2-weeks (14 days) is:\n\nSteps: {\"avg\": 12469.17, \"std\": 4983.33, \"min\": 5186.00, \"max\": 19036.00}.\nBurned Calories in kcal: {\"avg\": 2830.89, \"std\": 687.18, \"min\": 1641.60, \"max\": 3640.70}.\nResting HeartRate in Beats per minute: {\"avg\": 48.94, \"std\": 19.99, \"min\": 0.00, \"max\": 58.00}.\nSleep in Hours: {\"avg\": 7.24, \"std\": 0.62, \"min\": 6.60, \"max\": 8.25}.\n\n\nWhat is the predicted stress level between 1 and 5?\n\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\n\nThe response should be a single discrete integer value. Use the following format to produce output: \n \"The predicted stress level is [Your response here]\"\n",
+          "response": "The predicted stress level is 3",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 539331637,
+            "load_duration": 0,
+            "prompt_eval_count": 354,
+            "prompt_eval_duration": 71516274,
+            "eval_count": 8,
+            "eval_duration": 467815363,
+            "tokens_per_second": 17.100763747256416
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-11-15",
+          "window_start": "2019-11-02",
+          "seed": 0,
+          "created_at": "2026-12-08T04:04:05.311100+00:00",
+          "prompt": "Given the user's profile as age: {54}-year-old, sex: {male} and height: {180} cm\n\nThe recorded data from the past 2-weeks (14 days) is:\n\nSteps: {\"avg\": 12395.00, \"std\": 4617.24, \"min\": 5186.00, \"max\": 19036.00}.\nBurned Calories in kcal: {\"avg\": 2847.03, \"std\": 644.21, \"min\": 1641.60, \"max\": 3640.70}.\nResting HeartRate in Beats per minute: {\"avg\": 49.71, \"std\": 18.81, \"min\": 0.00, \"max\": 58.00}.\nSleep in Hours: {\"avg\": 7.20, \"std\": 0.57, \"min\": 6.60, \"max\": 8.25}.\n\n\nWhat is the predicted stress level between 1 and 5?\n\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\n\nThe response should be a single discrete integer value. Use the following format to produce output: \n \"The predicted stress level is [Your response here]\"\n",
+          "response": "The predicted stress level is 3",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 539357425,
+            "load_duration": 0,
+            "prompt_eval_count": 354,
+            "prompt_eval_duration": 71557912,
+            "eval_count": 8,
+            "eval_duration": 467799513,
+            "tokens_per_second": 17.10134315595151
+          }
+        }
+      }
+    ]
+  ]
+}

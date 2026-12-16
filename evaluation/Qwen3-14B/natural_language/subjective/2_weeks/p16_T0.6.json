@@ -1,0 +1,3080 @@
+{
+  "settings": {
+    "model": "Qwen3-14B",
+    "model_path": "../Qwen3-14B",
+    "add_subjective": true,
+    "add_objective": false,
+    "temperature": 0.6,
+    "seed": [
+      0
+    ],
+    "interval": "2w",
+    "window_days": 14,
+    "prompting_strategy": "Natural Language String",
+    "participant_id": "p16"
+  },
+  "initial_prompt": {
+    "role": "system",
+    "prompt": "You are a personalized healthcare agent trained to predict stress score which ranges from 1 to 5 based on physiological data and user information."
+  },
+  "responses": [
+    [
+      {
+        "response": {
+          "predicted_day": "2019-11-14",
+          "window_start": "2019-11-01",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:21.723518+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN\nMood (Out of 5): NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN\nSleep Quality (Out of 5): NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 579123700,
+            "load_duration": 0,
+            "prompt_eval_count": 257,
+            "prompt_eval_duration": 66244080,
+            "eval_count": 9,
+            "eval_duration": 512879620,
+            "tokens_per_second": 17.54797743766851
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-11-15",
+          "window_start": "2019-11-02",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:22.304547+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, 3\nMood (Out of 5): NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, 4\nSleep Quality (Out of 5): NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 4,
+          "generationCompletionInformation": {
+            "total_duration": 579929587,
+            "load_duration": 0,
+            "prompt_eval_count": 260,
+            "prompt_eval_duration": 66644324,
+            "eval_count": 9,
+            "eval_duration": 513285263,
+            "tokens_per_second": 17.534109487963228
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-11-16",
+          "window_start": "2019-11-03",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:22.886603+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, 3, 3\nMood (Out of 5): NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, 4, 4\nSleep Quality (Out of 5): NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, 3, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 4,
+          "generationCompletionInformation": {
+            "total_duration": 580701790,
+            "load_duration": 0,
+            "prompt_eval_count": 263,
+            "prompt_eval_duration": 67136460,
+            "eval_count": 9,
+            "eval_duration": 513565330,
+            "tokens_per_second": 17.524547461176944
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-11-17",
+          "window_start": "2019-11-04",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:23.469349+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, 3, 3, 3\nMood (Out of 5): NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, 4, 4, 4\nSleep Quality (Out of 5): NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, 3, 3, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 580788373,
+            "load_duration": 0,
+            "prompt_eval_count": 266,
+            "prompt_eval_duration": 67191944,
+            "eval_count": 9,
+            "eval_duration": 513596429,
+            "tokens_per_second": 17.523486324707292
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-11-18",
+          "window_start": "2019-11-05",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:24.052095+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, 3, 3, 3, 3\nMood (Out of 5): NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, 4, 4, 4, 3\nSleep Quality (Out of 5): NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, 3, 3, 3, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 581323429,
+            "load_duration": 0,
+            "prompt_eval_count": 269,
+            "prompt_eval_duration": 67478974,
+            "eval_count": 9,
+            "eval_duration": 513844455,
+            "tokens_per_second": 17.515027966974948
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-11-19",
+          "window_start": "2019-11-06",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:24.635438+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, 3, 3, 3, 3, 3\nMood (Out of 5): NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, 4, 4, 4, 3, 4\nSleep Quality (Out of 5): NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, 3, 3, 3, 3, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 4,
+          "generationCompletionInformation": {
+            "total_duration": 581443686,
+            "load_duration": 0,
+            "prompt_eval_count": 272,
+            "prompt_eval_duration": 67442446,
+            "eval_count": 9,
+            "eval_duration": 514001240,
+            "tokens_per_second": 17.50968538519479
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-11-20",
+          "window_start": "2019-11-07",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:25.219071+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, 3, 3, 3, 3, 3, 2\nMood (Out of 5): NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, 4, 4, 4, 3, 4, 3\nSleep Quality (Out of 5): NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, 3, 3, 3, 3, 3, 2\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 581437534,
+            "load_duration": 0,
+            "prompt_eval_count": 275,
+            "prompt_eval_duration": 67543306,
+            "eval_count": 9,
+            "eval_duration": 513894228,
+            "tokens_per_second": 17.513331556625307
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-11-21",
+          "window_start": "2019-11-08",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:25.802817+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, NaN, NaN, NaN, NaN, NaN, NaN, 3, 3, 3, 3, 3, 2, 2\nMood (Out of 5): NaN, NaN, NaN, NaN, NaN, NaN, NaN, 4, 4, 4, 3, 4, 3, 3\nSleep Quality (Out of 5): NaN, NaN, NaN, NaN, NaN, NaN, NaN, 3, 3, 3, 3, 3, 2, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 581950149,
+            "load_duration": 0,
+            "prompt_eval_count": 278,
+            "prompt_eval_duration": 67915626,
+            "eval_count": 9,
+            "eval_duration": 514034523,
+            "tokens_per_second": 17.508551658114996
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-11-22",
+          "window_start": "2019-11-09",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:26.386958+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, NaN, NaN, NaN, NaN, NaN, 3, 3, 3, 3, 3, 2, 2, 2\nMood (Out of 5): NaN, NaN, NaN, NaN, NaN, NaN, 4, 4, 4, 3, 4, 3, 3, 3\nSleep Quality (Out of 5): NaN, NaN, NaN, NaN, NaN, NaN, 3, 3, 3, 3, 3, 2, 3, 2\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 582748321,
+            "load_duration": 0,
+            "prompt_eval_count": 281,
+            "prompt_eval_duration": 68195753,
+            "eval_count": 9,
+            "eval_duration": 514552568,
+            "tokens_per_second": 17.490924270345882
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-11-23",
+          "window_start": "2019-11-10",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:26.972162+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, NaN, NaN, NaN, NaN, 3, 3, 3, 3, 3, 2, 2, 2, 3\nMood (Out of 5): NaN, NaN, NaN, NaN, NaN, 4, 4, 4, 3, 4, 3, 3, 3, 3\nSleep Quality (Out of 5): NaN, NaN, NaN, NaN, NaN, 3, 3, 3, 3, 3, 2, 3, 2, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 583034018,
+            "load_duration": 0,
+            "prompt_eval_count": 284,
+            "prompt_eval_duration": 68529391,
+            "eval_count": 9,
+            "eval_duration": 514504627,
+            "tokens_per_second": 17.49255405627285
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-11-24",
+          "window_start": "2019-11-11",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:27.557348+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, NaN, NaN, NaN, 3, 3, 3, 3, 3, 2, 2, 2, 3, 4\nMood (Out of 5): NaN, NaN, NaN, NaN, 4, 4, 4, 3, 4, 3, 3, 3, 3, 4\nSleep Quality (Out of 5): NaN, NaN, NaN, NaN, 3, 3, 3, 3, 3, 2, 3, 2, 3, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 583235187,
+            "load_duration": 0,
+            "prompt_eval_count": 287,
+            "prompt_eval_duration": 68565750,
+            "eval_count": 9,
+            "eval_duration": 514669437,
+            "tokens_per_second": 17.486952503845686
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-11-25",
+          "window_start": "2019-11-12",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:28.142761+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, NaN, NaN, 3, 3, 3, 3, 3, 2, 2, 2, 3, 4, 3\nMood (Out of 5): NaN, NaN, NaN, 4, 4, 4, 3, 4, 3, 3, 3, 3, 4, 3\nSleep Quality (Out of 5): NaN, NaN, NaN, 3, 3, 3, 3, 3, 2, 3, 2, 3, 3, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 583732813,
+            "load_duration": 0,
+            "prompt_eval_count": 290,
+            "prompt_eval_duration": 68876824,
+            "eval_count": 9,
+            "eval_duration": 514855989,
+            "tokens_per_second": 17.480616312690888
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-11-26",
+          "window_start": "2019-11-13",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:28.729154+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, NaN, 3, 3, 3, 3, 3, 2, 2, 2, 3, 4, 3, 3\nMood (Out of 5): NaN, NaN, 4, 4, 4, 3, 4, 3, 3, 3, 3, 4, 3, 3\nSleep Quality (Out of 5): NaN, NaN, 3, 3, 3, 3, 3, 2, 3, 2, 3, 3, 3, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 583946866,
+            "load_duration": 0,
+            "prompt_eval_count": 293,
+            "prompt_eval_duration": 69022969,
+            "eval_count": 9,
+            "eval_duration": 514923897,
+            "tokens_per_second": 17.478310974563296
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-11-27",
+          "window_start": "2019-11-14",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:29.315533+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, 3, 3, 3, 3, 3, 2, 2, 2, 3, 4, 3, 3, 2\nMood (Out of 5): NaN, 4, 4, 4, 3, 4, 3, 3, 3, 3, 4, 3, 3, 2\nSleep Quality (Out of 5): NaN, 3, 3, 3, 3, 3, 2, 3, 2, 3, 3, 3, 3, 2\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 584098561,
+            "load_duration": 0,
+            "prompt_eval_count": 296,
+            "prompt_eval_duration": 69070369,
+            "eval_count": 9,
+            "eval_duration": 515028192,
+            "tokens_per_second": 17.474771555806402
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-11-28",
+          "window_start": "2019-11-15",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:29.902047+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 3, 3, 3, 3, 2, 2, 2, 3, 4, 3, 3, 2, 3\nMood (Out of 5): 4, 4, 4, 3, 4, 3, 3, 3, 3, 4, 3, 3, 2, 3\nSleep Quality (Out of 5): 3, 3, 3, 3, 3, 2, 3, 2, 3, 3, 3, 3, 2, 4\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 584707157,
+            "load_duration": 0,
+            "prompt_eval_count": 299,
+            "prompt_eval_duration": 69305271,
+            "eval_count": 9,
+            "eval_duration": 515401886,
+            "tokens_per_second": 17.46210140953966
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-11-29",
+          "window_start": "2019-11-16",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:30.489221+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 3, 3, 3, 2, 2, 2, 3, 4, 3, 3, 2, 3, 3\nMood (Out of 5): 4, 4, 3, 4, 3, 3, 3, 3, 4, 3, 3, 2, 3, 3\nSleep Quality (Out of 5): 3, 3, 3, 3, 2, 3, 2, 3, 3, 3, 3, 2, 4, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 584941628,
+            "load_duration": 0,
+            "prompt_eval_count": 299,
+            "prompt_eval_duration": 69442910,
+            "eval_count": 9,
+            "eval_duration": 515498718,
+            "tokens_per_second": 17.458821303994007
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-11-30",
+          "window_start": "2019-11-17",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:31.076848+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 3, 3, 2, 2, 2, 3, 4, 3, 3, 2, 3, 3, 3\nMood (Out of 5): 4, 3, 4, 3, 3, 3, 3, 4, 3, 3, 2, 3, 3, 4\nSleep Quality (Out of 5): 3, 3, 3, 2, 3, 2, 3, 3, 3, 3, 2, 4, 3, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 584677401,
+            "load_duration": 0,
+            "prompt_eval_count": 299,
+            "prompt_eval_duration": 69227224,
+            "eval_count": 9,
+            "eval_duration": 515450177,
+            "tokens_per_second": 17.46046543699218
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-12-01",
+          "window_start": "2019-11-18",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:31.664101+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 3, 2, 2, 2, 3, 4, 3, 3, 2, 3, 3, 3, 3\nMood (Out of 5): 3, 4, 3, 3, 3, 3, 4, 3, 3, 2, 3, 3, 4, 4\nSleep Quality (Out of 5): 3, 3, 2, 3, 2, 3, 3, 3, 3, 2, 4, 3, 3, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 584715613,
+            "load_duration": 0,
+            "prompt_eval_count": 299,
+            "prompt_eval_duration": 69445254,
+            "eval_count": 9,
+            "eval_duration": 515270359,
+            "tokens_per_second": 17.466558754643987
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-12-02",
+          "window_start": "2019-11-19",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:32.251487+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 2, 2, 2, 3, 4, 3, 3, 2, 3, 3, 3, 3, NaN\nMood (Out of 5): 4, 3, 3, 3, 3, 4, 3, 3, 2, 3, 3, 4, 4, NaN\nSleep Quality (Out of 5): 3, 2, 3, 2, 3, 3, 3, 3, 2, 4, 3, 3, 3, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 584618239,
+            "load_duration": 0,
+            "prompt_eval_count": 296,
+            "prompt_eval_duration": 69100255,
+            "eval_count": 9,
+            "eval_duration": 515517984,
+            "tokens_per_second": 17.45816883082783
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-12-03",
+          "window_start": "2019-11-20",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:32.838583+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 2, 2, 2, 3, 4, 3, 3, 2, 3, 3, 3, 3, NaN, 3\nMood (Out of 5): 3, 3, 3, 3, 4, 3, 3, 2, 3, 3, 4, 4, NaN, 3\nSleep Quality (Out of 5): 2, 3, 2, 3, 3, 3, 3, 2, 4, 3, 3, 3, NaN, 2\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 584431999,
+            "load_duration": 0,
+            "prompt_eval_count": 296,
+            "prompt_eval_duration": 69160498,
+            "eval_count": 9,
+            "eval_duration": 515271501,
+            "tokens_per_second": 17.466520043381948
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-12-04",
+          "window_start": "2019-11-21",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:33.425674+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 2, 2, 3, 4, 3, 3, 2, 3, 3, 3, 3, NaN, 3, 4\nMood (Out of 5): 3, 3, 3, 4, 3, 3, 2, 3, 3, 4, 4, NaN, 3, 3\nSleep Quality (Out of 5): 3, 2, 3, 3, 3, 3, 2, 4, 3, 3, 3, NaN, 2, 4\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 2,
+          "generationCompletionInformation": {
+            "total_duration": 584612950,
+            "load_duration": 0,
+            "prompt_eval_count": 296,
+            "prompt_eval_duration": 69215542,
+            "eval_count": 9,
+            "eval_duration": 515397408,
+            "tokens_per_second": 17.462253127978478
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-12-05",
+          "window_start": "2019-11-22",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:34.012907+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 2, 3, 4, 3, 3, 2, 3, 3, 3, 3, NaN, 3, 4, 3\nMood (Out of 5): 3, 3, 4, 3, 3, 2, 3, 3, 4, 4, NaN, 3, 3, 3\nSleep Quality (Out of 5): 2, 3, 3, 3, 3, 2, 4, 3, 3, 3, NaN, 2, 4, 4\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 584141382,
+            "load_duration": 0,
+            "prompt_eval_count": 296,
+            "prompt_eval_duration": 69182710,
+            "eval_count": 9,
+            "eval_duration": 514958672,
+            "tokens_per_second": 17.47713066962391
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-12-06",
+          "window_start": "2019-11-23",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:34.599551+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 4, 3, 3, 2, 3, 3, 3, 3, NaN, 3, 4, 3, 3\nMood (Out of 5): 3, 4, 3, 3, 2, 3, 3, 4, 4, NaN, 3, 3, 3, 3\nSleep Quality (Out of 5): 3, 3, 3, 3, 2, 4, 3, 3, 3, NaN, 2, 4, 4, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 584249125,
+            "load_duration": 0,
+            "prompt_eval_count": 296,
+            "prompt_eval_duration": 69007901,
+            "eval_count": 9,
+            "eval_duration": 515241224,
+            "tokens_per_second": 17.467546424429734
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-12-07",
+          "window_start": "2019-11-24",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:35.186567+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 4, 3, 3, 2, 3, 3, 3, 3, NaN, 3, 4, 3, 3, 3\nMood (Out of 5): 4, 3, 3, 2, 3, 3, 4, 4, NaN, 3, 3, 3, 3, 3\nSleep Quality (Out of 5): 3, 3, 3, 2, 4, 3, 3, 3, NaN, 2, 4, 4, 3, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 2,
+          "generationCompletionInformation": {
+            "total_duration": 584402944,
+            "load_duration": 0,
+            "prompt_eval_count": 296,
+            "prompt_eval_duration": 69372918,
+            "eval_count": 9,
+            "eval_duration": 515030026,
+            "tokens_per_second": 17.474709328888718
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-12-08",
+          "window_start": "2019-11-25",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:35.773529+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 3, 2, 3, 3, 3, 3, NaN, 3, 4, 3, 3, 3, 3\nMood (Out of 5): 3, 3, 2, 3, 3, 4, 4, NaN, 3, 3, 3, 3, 3, 3\nSleep Quality (Out of 5): 3, 3, 2, 4, 3, 3, 3, NaN, 2, 4, 4, 3, 3, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3",
+          "stress_ground_truth": 1,
+          "generationCompletionInformation": {
+            "total_duration": 526837794,
+            "load_duration": 0,
+            "prompt_eval_count": 296,
+            "prompt_eval_duration": 69029812,
+            "eval_count": 8,
+            "eval_duration": 457807982,
+            "tokens_per_second": 17.474575181172792
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-12-09",
+          "window_start": "2019-11-26",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:36.303076+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 2, 3, 3, 3, 3, NaN, 3, 4, 3, 3, 3, 3, 3\nMood (Out of 5): 3, 2, 3, 3, 4, 4, NaN, 3, 3, 3, 3, 3, 3, 3\nSleep Quality (Out of 5): 3, 2, 4, 3, 3, 3, NaN, 2, 4, 4, 3, 3, 3, 2\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 1,
+          "generationCompletionInformation": {
+            "total_duration": 584557936,
+            "load_duration": 0,
+            "prompt_eval_count": 296,
+            "prompt_eval_duration": 69203509,
+            "eval_count": 9,
+            "eval_duration": 515354427,
+            "tokens_per_second": 17.463709494825004
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-12-10",
+          "window_start": "2019-11-27",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:36.890377+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 2, 3, 3, 3, 3, NaN, 3, 4, 3, 3, 3, 3, 3, 3\nMood (Out of 5): 2, 3, 3, 4, 4, NaN, 3, 3, 3, 3, 3, 3, 3, 3\nSleep Quality (Out of 5): 2, 4, 3, 3, 3, NaN, 2, 4, 4, 3, 3, 3, 2, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 584713899,
+            "load_duration": 0,
+            "prompt_eval_count": 296,
+            "prompt_eval_duration": 69139158,
+            "eval_count": 9,
+            "eval_duration": 515574741,
+            "tokens_per_second": 17.45624694984815
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-12-11",
+          "window_start": "2019-11-28",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:37.478053+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 3, 3, 3, NaN, 3, 4, 3, 3, 3, 3, 3, 3, 3\nMood (Out of 5): 3, 3, 4, 4, NaN, 3, 3, 3, 3, 3, 3, 3, 3, 4\nSleep Quality (Out of 5): 4, 3, 3, 3, NaN, 2, 4, 4, 3, 3, 3, 2, 3, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 4,
+          "generationCompletionInformation": {
+            "total_duration": 584595787,
+            "load_duration": 0,
+            "prompt_eval_count": 296,
+            "prompt_eval_duration": 69253965,
+            "eval_count": 9,
+            "eval_duration": 515341822,
+            "tokens_per_second": 17.464136648315726
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-12-12",
+          "window_start": "2019-11-29",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:38.065352+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 3, 3, NaN, 3, 4, 3, 3, 3, 3, 3, 3, 3, 3\nMood (Out of 5): 3, 4, 4, NaN, 3, 3, 3, 3, 3, 3, 3, 3, 4, 3\nSleep Quality (Out of 5): 3, 3, 3, NaN, 2, 4, 4, 3, 3, 3, 2, 3, 3, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 584460543,
+            "load_duration": 0,
+            "prompt_eval_count": 296,
+            "prompt_eval_duration": 69326070,
+            "eval_count": 9,
+            "eval_duration": 515134473,
+            "tokens_per_second": 17.47116621333164
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-12-13",
+          "window_start": "2019-11-30",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:38.652713+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 3, NaN, 3, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3\nMood (Out of 5): 4, 4, NaN, 3, 3, 3, 3, 3, 3, 3, 3, 4, 3, 5\nSleep Quality (Out of 5): 3, 3, NaN, 2, 4, 4, 3, 3, 3, 2, 3, 3, 3, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 4,
+          "generationCompletionInformation": {
+            "total_duration": 584421860,
+            "load_duration": 0,
+            "prompt_eval_count": 296,
+            "prompt_eval_duration": 69069437,
+            "eval_count": 9,
+            "eval_duration": 515352423,
+            "tokens_per_second": 17.463777404224995
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-12-14",
+          "window_start": "2019-12-01",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:39.240429+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, NaN, 3, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, NaN\nMood (Out of 5): 4, NaN, 3, 3, 3, 3, 3, 3, 3, 3, 4, 3, 5, NaN\nSleep Quality (Out of 5): 3, NaN, 2, 4, 4, 3, 3, 3, 2, 3, 3, 3, 3, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 583925256,
+            "load_duration": 0,
+            "prompt_eval_count": 293,
+            "prompt_eval_duration": 68941336,
+            "eval_count": 9,
+            "eval_duration": 514983920,
+            "tokens_per_second": 17.47627382229721
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-12-15",
+          "window_start": "2019-12-02",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:39.827635+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, 3, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, NaN, NaN\nMood (Out of 5): NaN, 3, 3, 3, 3, 3, 3, 3, 3, 4, 3, 5, NaN, NaN\nSleep Quality (Out of 5): NaN, 2, 4, 4, 3, 3, 3, 2, 3, 3, 3, 3, NaN, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 583795841,
+            "load_duration": 0,
+            "prompt_eval_count": 290,
+            "prompt_eval_duration": 68971923,
+            "eval_count": 9,
+            "eval_duration": 514823918,
+            "tokens_per_second": 17.48170526917904
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-12-16",
+          "window_start": "2019-12-03",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:40.414370+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, NaN, NaN, NaN\nMood (Out of 5): 3, 3, 3, 3, 3, 3, 3, 3, 4, 3, 5, NaN, NaN, NaN\nSleep Quality (Out of 5): 2, 4, 4, 3, 3, 3, 2, 3, 3, 3, 3, NaN, NaN, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 583233885,
+            "load_duration": 0,
+            "prompt_eval_count": 290,
+            "prompt_eval_duration": 68561171,
+            "eval_count": 9,
+            "eval_duration": 514672714,
+            "tokens_per_second": 17.4868411617407
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-12-17",
+          "window_start": "2019-12-04",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:41.000708+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, NaN, NaN, NaN, NaN\nMood (Out of 5): 3, 3, 3, 3, 3, 3, 3, 4, 3, 5, NaN, NaN, NaN, NaN\nSleep Quality (Out of 5): 4, 4, 3, 3, 3, 2, 3, 3, 3, 3, NaN, NaN, NaN, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 583435233,
+            "load_duration": 0,
+            "prompt_eval_count": 287,
+            "prompt_eval_duration": 68552645,
+            "eval_count": 9,
+            "eval_duration": 514882588,
+            "tokens_per_second": 17.479713258433204
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-12-18",
+          "window_start": "2019-12-05",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:41.587898+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 3, 3, 3, 3, 3, 3, 3, 3, NaN, NaN, NaN, NaN, NaN\nMood (Out of 5): 3, 3, 3, 3, 3, 3, 4, 3, 5, NaN, NaN, NaN, NaN, NaN\nSleep Quality (Out of 5): 4, 3, 3, 3, 2, 3, 3, 3, 3, NaN, NaN, NaN, NaN, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 582959008,
+            "load_duration": 0,
+            "prompt_eval_count": 284,
+            "prompt_eval_duration": 68495448,
+            "eval_count": 9,
+            "eval_duration": 514463560,
+            "tokens_per_second": 17.49395039757529
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-12-19",
+          "window_start": "2019-12-06",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:42.174118+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 3, 3, 3, 3, 3, 3, 3, NaN, NaN, NaN, NaN, NaN, NaN\nMood (Out of 5): 3, 3, 3, 3, 3, 4, 3, 5, NaN, NaN, NaN, NaN, NaN, NaN\nSleep Quality (Out of 5): 3, 3, 3, 2, 3, 3, 3, 3, NaN, NaN, NaN, NaN, NaN, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 582651980,
+            "load_duration": 0,
+            "prompt_eval_count": 281,
+            "prompt_eval_duration": 68141662,
+            "eval_count": 9,
+            "eval_duration": 514510318,
+            "tokens_per_second": 17.49236057108577
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-12-20",
+          "window_start": "2019-12-07",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:42.760092+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 3, 3, 3, 3, 3, 3, NaN, NaN, NaN, NaN, NaN, NaN, NaN\nMood (Out of 5): 3, 3, 3, 3, 4, 3, 5, NaN, NaN, NaN, NaN, NaN, NaN, NaN\nSleep Quality (Out of 5): 3, 3, 2, 3, 3, 3, 3, NaN, NaN, NaN, NaN, NaN, NaN, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 582047141,
+            "load_duration": 0,
+            "prompt_eval_count": 278,
+            "prompt_eval_duration": 67933850,
+            "eval_count": 9,
+            "eval_duration": 514113291,
+            "tokens_per_second": 17.505869148984907
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-12-21",
+          "window_start": "2019-12-08",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:43.345170+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 3, 3, 3, 3, 3, NaN, NaN, NaN, NaN, NaN, NaN, NaN, 3\nMood (Out of 5): 3, 3, 3, 4, 3, 5, NaN, NaN, NaN, NaN, NaN, NaN, NaN, 3\nSleep Quality (Out of 5): 3, 2, 3, 3, 3, 3, NaN, NaN, NaN, NaN, NaN, NaN, NaN, 4\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 582327248,
+            "load_duration": 0,
+            "prompt_eval_count": 278,
+            "prompt_eval_duration": 68093410,
+            "eval_count": 9,
+            "eval_duration": 514233838,
+            "tokens_per_second": 17.501765412800392
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-12-22",
+          "window_start": "2019-12-09",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:43.930909+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 3, 3, 3, 3, NaN, NaN, NaN, NaN, NaN, NaN, NaN, 3, 3\nMood (Out of 5): 3, 3, 4, 3, 5, NaN, NaN, NaN, NaN, NaN, NaN, NaN, 3, 3\nSleep Quality (Out of 5): 2, 3, 3, 3, 3, NaN, NaN, NaN, NaN, NaN, NaN, NaN, 4, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 581972060,
+            "load_duration": 0,
+            "prompt_eval_count": 278,
+            "prompt_eval_duration": 67859060,
+            "eval_count": 9,
+            "eval_duration": 514113000,
+            "tokens_per_second": 17.505879057716882
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-12-23",
+          "window_start": "2019-12-10",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:44.516197+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 3, 3, 3, NaN, NaN, NaN, NaN, NaN, NaN, NaN, 3, 3, 3\nMood (Out of 5): 3, 4, 3, 5, NaN, NaN, NaN, NaN, NaN, NaN, NaN, 3, 3, 4\nSleep Quality (Out of 5): 3, 3, 3, 3, NaN, NaN, NaN, NaN, NaN, NaN, NaN, 4, 3, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 4,
+          "generationCompletionInformation": {
+            "total_duration": 581635867,
+            "load_duration": 0,
+            "prompt_eval_count": 278,
+            "prompt_eval_duration": 67706162,
+            "eval_count": 9,
+            "eval_duration": 513929705,
+            "tokens_per_second": 17.512122596610755
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-12-24",
+          "window_start": "2019-12-11",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:45.101069+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 3, 3, NaN, NaN, NaN, NaN, NaN, NaN, NaN, 3, 3, 3, 3\nMood (Out of 5): 4, 3, 5, NaN, NaN, NaN, NaN, NaN, NaN, NaN, 3, 3, 4, 5\nSleep Quality (Out of 5): 3, 3, 3, NaN, NaN, NaN, NaN, NaN, NaN, NaN, 4, 3, 3, 4\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 4,
+          "generationCompletionInformation": {
+            "total_duration": 581998019,
+            "load_duration": 0,
+            "prompt_eval_count": 278,
+            "prompt_eval_duration": 67975178,
+            "eval_count": 9,
+            "eval_duration": 514022841,
+            "tokens_per_second": 17.508949568254693
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-12-25",
+          "window_start": "2019-12-12",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:45.686527+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 3, NaN, NaN, NaN, NaN, NaN, NaN, NaN, 3, 3, 3, 3, 3\nMood (Out of 5): 3, 5, NaN, NaN, NaN, NaN, NaN, NaN, NaN, 3, 3, 4, 5, 3\nSleep Quality (Out of 5): 3, 3, NaN, NaN, NaN, NaN, NaN, NaN, NaN, 4, 3, 3, 4, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 582256866,
+            "load_duration": 0,
+            "prompt_eval_count": 278,
+            "prompt_eval_duration": 68038888,
+            "eval_count": 9,
+            "eval_duration": 514217978,
+            "tokens_per_second": 17.50230521889688
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-12-26",
+          "window_start": "2019-12-13",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:46.272122+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, NaN, NaN, NaN, NaN, NaN, NaN, NaN, 3, 3, 3, 3, 3, 3\nMood (Out of 5): 5, NaN, NaN, NaN, NaN, NaN, NaN, NaN, 3, 3, 4, 5, 3, 3\nSleep Quality (Out of 5): 3, NaN, NaN, NaN, NaN, NaN, NaN, NaN, 4, 3, 3, 4, 3, 4\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 582076877,
+            "load_duration": 0,
+            "prompt_eval_count": 278,
+            "prompt_eval_duration": 67852798,
+            "eval_count": 9,
+            "eval_duration": 514224079,
+            "tokens_per_second": 17.50209756319093
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-12-27",
+          "window_start": "2019-12-14",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:46.857392+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, NaN, NaN, NaN, NaN, NaN, NaN, 3, 3, 3, 3, 3, 3, 2\nMood (Out of 5): NaN, NaN, NaN, NaN, NaN, NaN, NaN, 3, 3, 4, 5, 3, 3, 3\nSleep Quality (Out of 5): NaN, NaN, NaN, NaN, NaN, NaN, NaN, 4, 3, 3, 4, 3, 4, 2\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 582067660,
+            "load_duration": 0,
+            "prompt_eval_count": 278,
+            "prompt_eval_duration": 67929462,
+            "eval_count": 9,
+            "eval_duration": 514138198,
+            "tokens_per_second": 17.50502109162486
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-12-28",
+          "window_start": "2019-12-15",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:47.442740+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, NaN, NaN, NaN, NaN, NaN, 3, 3, 3, 3, 3, 3, 2, NaN\nMood (Out of 5): NaN, NaN, NaN, NaN, NaN, NaN, 3, 3, 4, 5, 3, 3, 3, NaN\nSleep Quality (Out of 5): NaN, NaN, NaN, NaN, NaN, NaN, 4, 3, 3, 4, 3, 4, 2, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 582462192,
+            "load_duration": 0,
+            "prompt_eval_count": 278,
+            "prompt_eval_duration": 68061611,
+            "eval_count": 9,
+            "eval_duration": 514400581,
+            "tokens_per_second": 17.49609221378387
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-12-29",
+          "window_start": "2019-12-16",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:48.029206+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, NaN, NaN, NaN, NaN, 3, 3, 3, 3, 3, 3, 2, NaN, 3\nMood (Out of 5): NaN, NaN, NaN, NaN, NaN, 3, 3, 4, 5, 3, 3, 3, NaN, 4\nSleep Quality (Out of 5): NaN, NaN, NaN, NaN, NaN, 4, 3, 3, 4, 3, 4, 2, NaN, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 4,
+          "generationCompletionInformation": {
+            "total_duration": 582365120,
+            "load_duration": 0,
+            "prompt_eval_count": 281,
+            "prompt_eval_duration": 68039159,
+            "eval_count": 9,
+            "eval_duration": 514325961,
+            "tokens_per_second": 17.498630600915746
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-12-30",
+          "window_start": "2019-12-17",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:48.615311+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, NaN, NaN, NaN, 3, 3, 3, 3, 3, 3, 2, NaN, 3, 2\nMood (Out of 5): NaN, NaN, NaN, NaN, 3, 3, 4, 5, 3, 3, 3, NaN, 4, 3\nSleep Quality (Out of 5): NaN, NaN, NaN, NaN, 4, 3, 3, 4, 3, 4, 2, NaN, 3, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 583019451,
+            "load_duration": 0,
+            "prompt_eval_count": 284,
+            "prompt_eval_duration": 68297534,
+            "eval_count": 9,
+            "eval_duration": 514721917,
+            "tokens_per_second": 17.485169569727102
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2019-12-31",
+          "window_start": "2019-12-18",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:49.201638+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, NaN, NaN, 3, 3, 3, 3, 3, 3, 2, NaN, 3, 2, 3\nMood (Out of 5): NaN, NaN, NaN, 3, 3, 4, 5, 3, 3, 3, NaN, 4, 3, 4\nSleep Quality (Out of 5): NaN, NaN, NaN, 4, 3, 3, 4, 3, 4, 2, NaN, 3, 3, 4\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 4,
+          "generationCompletionInformation": {
+            "total_duration": 582953277,
+            "load_duration": 0,
+            "prompt_eval_count": 287,
+            "prompt_eval_duration": 68531695,
+            "eval_count": 9,
+            "eval_duration": 514421582,
+            "tokens_per_second": 17.49537794469906
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-01-01",
+          "window_start": "2019-12-19",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:49.788378+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, NaN, 3, 3, 3, 3, 3, 3, 2, NaN, 3, 2, 3, 2\nMood (Out of 5): NaN, NaN, 3, 3, 4, 5, 3, 3, 3, NaN, 4, 3, 4, 4\nSleep Quality (Out of 5): NaN, NaN, 4, 3, 3, 4, 3, 4, 2, NaN, 3, 3, 4, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 4,
+          "generationCompletionInformation": {
+            "total_duration": 583594503,
+            "load_duration": 0,
+            "prompt_eval_count": 290,
+            "prompt_eval_duration": 68530784,
+            "eval_count": 9,
+            "eval_duration": 515063719,
+            "tokens_per_second": 17.473566217153802
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-01-02",
+          "window_start": "2019-12-20",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:50.375599+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, 3, 3, 3, 3, 3, 3, 2, NaN, 3, 2, 3, 2, NaN\nMood (Out of 5): NaN, 3, 3, 4, 5, 3, 3, 3, NaN, 4, 3, 4, 4, NaN\nSleep Quality (Out of 5): NaN, 4, 3, 3, 4, 3, 4, 2, NaN, 3, 3, 4, 3, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 583895730,
+            "load_duration": 0,
+            "prompt_eval_count": 290,
+            "prompt_eval_duration": 68811562,
+            "eval_count": 9,
+            "eval_duration": 515084168,
+            "tokens_per_second": 17.472872511197043
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-01-03",
+          "window_start": "2019-12-21",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:50.963283+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 3, 3, 3, 3, 3, 2, NaN, 3, 2, 3, 2, NaN, NaN\nMood (Out of 5): 3, 3, 4, 5, 3, 3, 3, NaN, 4, 3, 4, 4, NaN, NaN\nSleep Quality (Out of 5): 4, 3, 3, 4, 3, 4, 2, NaN, 3, 3, 4, 3, NaN, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 526403046,
+            "load_duration": 0,
+            "prompt_eval_count": 290,
+            "prompt_eval_duration": 68913904,
+            "eval_count": 8,
+            "eval_duration": 457489142,
+            "tokens_per_second": 17.486753816771458
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-01-04",
+          "window_start": "2019-12-22",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:51.493198+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 3, 3, 3, 3, 2, NaN, 3, 2, 3, 2, NaN, NaN, NaN\nMood (Out of 5): 3, 4, 5, 3, 3, 3, NaN, 4, 3, 4, 4, NaN, NaN, NaN\nSleep Quality (Out of 5): 3, 3, 4, 3, 4, 2, NaN, 3, 3, 4, 3, NaN, NaN, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 583402782,
+            "load_duration": 0,
+            "prompt_eval_count": 287,
+            "prompt_eval_duration": 68516076,
+            "eval_count": 9,
+            "eval_duration": 514886706,
+            "tokens_per_second": 17.479573457855018
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-01-05",
+          "window_start": "2019-12-23",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:52.080648+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 3, 3, 3, 2, NaN, 3, 2, 3, 2, NaN, NaN, NaN, NaN\nMood (Out of 5): 4, 5, 3, 3, 3, NaN, 4, 3, 4, 4, NaN, NaN, NaN, NaN\nSleep Quality (Out of 5): 3, 4, 3, 4, 2, NaN, 3, 3, 4, 3, NaN, NaN, NaN, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 583332139,
+            "load_duration": 0,
+            "prompt_eval_count": 284,
+            "prompt_eval_duration": 68551923,
+            "eval_count": 9,
+            "eval_duration": 514780216,
+            "tokens_per_second": 17.48318936949978
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-01-06",
+          "window_start": "2019-12-24",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:52.667907+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 3, 3, 2, NaN, 3, 2, 3, 2, NaN, NaN, NaN, NaN, NaN\nMood (Out of 5): 5, 3, 3, 3, NaN, 4, 3, 4, 4, NaN, NaN, NaN, NaN, NaN\nSleep Quality (Out of 5): 4, 3, 4, 2, NaN, 3, 3, 4, 3, NaN, NaN, NaN, NaN, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 582443217,
+            "load_duration": 0,
+            "prompt_eval_count": 281,
+            "prompt_eval_duration": 68052243,
+            "eval_count": 9,
+            "eval_duration": 514390974,
+            "tokens_per_second": 17.49641897876692
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-01-07",
+          "window_start": "2019-12-25",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:53.254026+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 3, 2, NaN, 3, 2, 3, 2, NaN, NaN, NaN, NaN, NaN, 2\nMood (Out of 5): 3, 3, 3, NaN, 4, 3, 4, 4, NaN, NaN, NaN, NaN, NaN, 3\nSleep Quality (Out of 5): 3, 4, 2, NaN, 3, 3, 4, 3, NaN, NaN, NaN, NaN, NaN, 2\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 582614669,
+            "load_duration": 0,
+            "prompt_eval_count": 281,
+            "prompt_eval_duration": 68114761,
+            "eval_count": 9,
+            "eval_duration": 514499908,
+            "tokens_per_second": 17.49271449821134
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-01-08",
+          "window_start": "2019-12-26",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:53.840522+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 2, NaN, 3, 2, 3, 2, NaN, NaN, NaN, NaN, NaN, 2, 3\nMood (Out of 5): 3, 3, NaN, 4, 3, 4, 4, NaN, NaN, NaN, NaN, NaN, 3, 3\nSleep Quality (Out of 5): 4, 2, NaN, 3, 3, 4, 3, NaN, NaN, NaN, NaN, NaN, 2, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 582703546,
+            "load_duration": 0,
+            "prompt_eval_count": 281,
+            "prompt_eval_duration": 68318113,
+            "eval_count": 9,
+            "eval_duration": 514385433,
+            "tokens_per_second": 17.496607451556663
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-01-09",
+          "window_start": "2019-12-27",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:54.427171+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 2, NaN, 3, 2, 3, 2, NaN, NaN, NaN, NaN, NaN, 2, 3, 3\nMood (Out of 5): 3, NaN, 4, 3, 4, 4, NaN, NaN, NaN, NaN, NaN, 3, 3, 3\nSleep Quality (Out of 5): 2, NaN, 3, 3, 4, 3, NaN, NaN, NaN, NaN, NaN, 2, 3, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 582607305,
+            "load_duration": 0,
+            "prompt_eval_count": 281,
+            "prompt_eval_duration": 68074034,
+            "eval_count": 9,
+            "eval_duration": 514533271,
+            "tokens_per_second": 17.491580248073014
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-01-10",
+          "window_start": "2019-12-28",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:55.013718+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, 3, 2, 3, 2, NaN, NaN, NaN, NaN, NaN, 2, 3, 3, 3\nMood (Out of 5): NaN, 4, 3, 4, 4, NaN, NaN, NaN, NaN, NaN, 3, 3, 3, 4\nSleep Quality (Out of 5): NaN, 3, 3, 4, 3, NaN, NaN, NaN, NaN, NaN, 2, 3, 3, 4\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 582197825,
+            "load_duration": 0,
+            "prompt_eval_count": 281,
+            "prompt_eval_duration": 68016566,
+            "eval_count": 9,
+            "eval_duration": 514181259,
+            "tokens_per_second": 17.503555103318146
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-01-11",
+          "window_start": "2019-12-29",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:55.599914+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 2, 3, 2, NaN, NaN, NaN, NaN, NaN, 2, 3, 3, 3, 2\nMood (Out of 5): 4, 3, 4, 4, NaN, NaN, NaN, NaN, NaN, 3, 3, 3, 4, 3\nSleep Quality (Out of 5): 3, 3, 4, 3, NaN, NaN, NaN, NaN, NaN, 2, 3, 3, 4, 2\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 583200081,
+            "load_duration": 0,
+            "prompt_eval_count": 284,
+            "prompt_eval_duration": 68616485,
+            "eval_count": 9,
+            "eval_duration": 514583596,
+            "tokens_per_second": 17.489869614887606
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-01-12",
+          "window_start": "2019-12-30",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:56.187349+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 2, 3, 2, NaN, NaN, NaN, NaN, NaN, 2, 3, 3, 3, 2, 3\nMood (Out of 5): 3, 4, 4, NaN, NaN, NaN, NaN, NaN, 3, 3, 3, 4, 3, 3\nSleep Quality (Out of 5): 3, 4, 3, NaN, NaN, NaN, NaN, NaN, 2, 3, 3, 4, 2, 4\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 582922499,
+            "load_duration": 0,
+            "prompt_eval_count": 284,
+            "prompt_eval_duration": 68215501,
+            "eval_count": 9,
+            "eval_duration": 514706998,
+            "tokens_per_second": 17.485676384761337
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-01-13",
+          "window_start": "2019-12-31",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:56.774328+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 2, NaN, NaN, NaN, NaN, NaN, 2, 3, 3, 3, 2, 3, 3\nMood (Out of 5): 4, 4, NaN, NaN, NaN, NaN, NaN, 3, 3, 3, 4, 3, 3, 4\nSleep Quality (Out of 5): 4, 3, NaN, NaN, NaN, NaN, NaN, 2, 3, 3, 4, 2, 4, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 4,
+          "generationCompletionInformation": {
+            "total_duration": 582835404,
+            "load_duration": 0,
+            "prompt_eval_count": 284,
+            "prompt_eval_duration": 68413793,
+            "eval_count": 9,
+            "eval_duration": 514421611,
+            "tokens_per_second": 17.49537695841476
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-01-14",
+          "window_start": "2020-01-01",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:57.361179+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 2, NaN, NaN, NaN, NaN, NaN, 2, 3, 3, 3, 2, 3, 3, 3\nMood (Out of 5): 4, NaN, NaN, NaN, NaN, NaN, 3, 3, 3, 4, 3, 3, 4, 3\nSleep Quality (Out of 5): 3, NaN, NaN, NaN, NaN, NaN, 2, 3, 3, 4, 2, 4, 3, 4\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 583164193,
+            "load_duration": 0,
+            "prompt_eval_count": 284,
+            "prompt_eval_duration": 68600735,
+            "eval_count": 9,
+            "eval_duration": 514563458,
+            "tokens_per_second": 17.490554099937658
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-01-15",
+          "window_start": "2020-01-02",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:57.948539+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, NaN, NaN, NaN, NaN, 2, 3, 3, 3, 2, 3, 3, 3, 2\nMood (Out of 5): NaN, NaN, NaN, NaN, NaN, 3, 3, 3, 4, 3, 3, 4, 3, 3\nSleep Quality (Out of 5): NaN, NaN, NaN, NaN, NaN, 2, 3, 3, 4, 2, 4, 3, 4, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 2,
+          "generationCompletionInformation": {
+            "total_duration": 582987440,
+            "load_duration": 0,
+            "prompt_eval_count": 284,
+            "prompt_eval_duration": 68301442,
+            "eval_count": 9,
+            "eval_duration": 514685998,
+            "tokens_per_second": 17.486389827919893
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-01-16",
+          "window_start": "2020-01-03",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:58.535934+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, NaN, NaN, NaN, 2, 3, 3, 3, 2, 3, 3, 3, 2, 2\nMood (Out of 5): NaN, NaN, NaN, NaN, 3, 3, 3, 4, 3, 3, 4, 3, 3, 3\nSleep Quality (Out of 5): NaN, NaN, NaN, NaN, 2, 3, 3, 4, 2, 4, 3, 4, 3, 2\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 583639668,
+            "load_duration": 0,
+            "prompt_eval_count": 287,
+            "prompt_eval_duration": 68814388,
+            "eval_count": 9,
+            "eval_duration": 514825280,
+            "tokens_per_second": 17.481659020318503
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-01-17",
+          "window_start": "2020-01-04",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:59.123827+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, NaN, NaN, 2, 3, 3, 3, 2, 3, 3, 3, 2, 2, 3\nMood (Out of 5): NaN, NaN, NaN, 3, 3, 3, 4, 3, 3, 4, 3, 3, 3, 3\nSleep Quality (Out of 5): NaN, NaN, NaN, 2, 3, 3, 4, 2, 4, 3, 4, 3, 2, 2\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 2,
+          "generationCompletionInformation": {
+            "total_duration": 583850855,
+            "load_duration": 0,
+            "prompt_eval_count": 290,
+            "prompt_eval_duration": 68774813,
+            "eval_count": 9,
+            "eval_duration": 515076042,
+            "tokens_per_second": 17.473148168673703
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-01-18",
+          "window_start": "2020-01-05",
+          "seed": 0,
+          "created_at": "2026-12-10T07:16:59.711885+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, NaN, 2, 3, 3, 3, 2, 3, 3, 3, 2, 2, 3, NaN\nMood (Out of 5): NaN, NaN, 3, 3, 3, 4, 3, 3, 4, 3, 3, 3, 3, NaN\nSleep Quality (Out of 5): NaN, NaN, 2, 3, 3, 4, 2, 4, 3, 4, 3, 2, 2, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 583676527,
+            "load_duration": 0,
+            "prompt_eval_count": 290,
+            "prompt_eval_duration": 68657162,
+            "eval_count": 9,
+            "eval_duration": 515019365,
+            "tokens_per_second": 17.47507105873582
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-01-19",
+          "window_start": "2020-01-06",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:00.299858+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, 2, 3, 3, 3, 2, 3, 3, 3, 2, 2, 3, NaN, 3\nMood (Out of 5): NaN, 3, 3, 3, 4, 3, 3, 4, 3, 3, 3, 3, NaN, 3\nSleep Quality (Out of 5): NaN, 2, 3, 3, 4, 2, 4, 3, 4, 3, 2, 2, NaN, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 584669406,
+            "load_duration": 0,
+            "prompt_eval_count": 293,
+            "prompt_eval_duration": 69269273,
+            "eval_count": 9,
+            "eval_duration": 515400133,
+            "tokens_per_second": 17.462160802352763
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-01-20",
+          "window_start": "2020-01-07",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:00.888912+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 2, 3, 3, 3, 2, 3, 3, 3, 2, 2, 3, NaN, 3, 3\nMood (Out of 5): 3, 3, 3, 4, 3, 3, 4, 3, 3, 3, 3, NaN, 3, 3\nSleep Quality (Out of 5): 2, 3, 3, 4, 2, 4, 3, 4, 3, 2, 2, NaN, 3, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 584429304,
+            "load_duration": 0,
+            "prompt_eval_count": 296,
+            "prompt_eval_duration": 69170057,
+            "eval_count": 9,
+            "eval_duration": 515259247,
+            "tokens_per_second": 17.466935435706986
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-01-21",
+          "window_start": "2020-01-08",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:01.477741+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 3, 3, 2, 3, 3, 3, 2, 2, 3, NaN, 3, 3, 2\nMood (Out of 5): 3, 3, 4, 3, 3, 4, 3, 3, 3, 3, NaN, 3, 3, 3\nSleep Quality (Out of 5): 3, 3, 4, 2, 4, 3, 4, 3, 2, 2, NaN, 3, 3, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3",
+          "stress_ground_truth": 2,
+          "generationCompletionInformation": {
+            "total_duration": 527203031,
+            "load_duration": 0,
+            "prompt_eval_count": 296,
+            "prompt_eval_duration": 69515065,
+            "eval_count": 8,
+            "eval_duration": 457687966,
+            "tokens_per_second": 17.4791574048071
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-01-22",
+          "window_start": "2020-01-09",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:02.009332+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 3, 2, 3, 3, 3, 2, 2, 3, NaN, 3, 3, 2, 3\nMood (Out of 5): 3, 4, 3, 3, 4, 3, 3, 3, 3, NaN, 3, 3, 3, 3\nSleep Quality (Out of 5): 3, 4, 2, 4, 3, 4, 3, 2, 2, NaN, 3, 3, 3, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3",
+          "stress_ground_truth": 4,
+          "generationCompletionInformation": {
+            "total_duration": 526750230,
+            "load_duration": 0,
+            "prompt_eval_count": 296,
+            "prompt_eval_duration": 69148727,
+            "eval_count": 8,
+            "eval_duration": 457601503,
+            "tokens_per_second": 17.482460060888393
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-01-23",
+          "window_start": "2020-01-10",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:02.540545+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 2, 3, 3, 3, 2, 2, 3, NaN, 3, 3, 2, 3, NaN\nMood (Out of 5): 4, 3, 3, 4, 3, 3, 3, 3, NaN, 3, 3, 3, 3, NaN\nSleep Quality (Out of 5): 4, 2, 4, 3, 4, 3, 2, 2, NaN, 3, 3, 3, 3, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 584138466,
+            "load_duration": 0,
+            "prompt_eval_count": 293,
+            "prompt_eval_duration": 68974328,
+            "eval_count": 9,
+            "eval_duration": 515164138,
+            "tokens_per_second": 17.470160160876723
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-01-24",
+          "window_start": "2020-01-11",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:03.129203+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 2, 3, 3, 3, 2, 2, 3, NaN, 3, 3, 2, 3, NaN, 4\nMood (Out of 5): 3, 3, 4, 3, 3, 3, 3, NaN, 3, 3, 3, 3, NaN, 3\nSleep Quality (Out of 5): 2, 4, 3, 4, 3, 2, 2, NaN, 3, 3, 3, 3, NaN, 4\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 4,
+          "generationCompletionInformation": {
+            "total_duration": 583877145,
+            "load_duration": 0,
+            "prompt_eval_count": 293,
+            "prompt_eval_duration": 68930535,
+            "eval_count": 9,
+            "eval_duration": 514946610,
+            "tokens_per_second": 17.477540050219964
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-01-25",
+          "window_start": "2020-01-12",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:03.717610+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 3, 3, 2, 2, 3, NaN, 3, 3, 2, 3, NaN, 4, 3\nMood (Out of 5): 3, 4, 3, 3, 3, 3, NaN, 3, 3, 3, 3, NaN, 3, 3\nSleep Quality (Out of 5): 4, 3, 4, 3, 2, 2, NaN, 3, 3, 3, 3, NaN, 4, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 584160969,
+            "load_duration": 0,
+            "prompt_eval_count": 293,
+            "prompt_eval_duration": 69099714,
+            "eval_count": 9,
+            "eval_duration": 515061255,
+            "tokens_per_second": 17.47364980889506
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-01-26",
+          "window_start": "2020-01-13",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:04.306596+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 3, 2, 2, 3, NaN, 3, 3, 2, 3, NaN, 4, 3, 4\nMood (Out of 5): 4, 3, 3, 3, 3, NaN, 3, 3, 3, 3, NaN, 3, 3, 4\nSleep Quality (Out of 5): 3, 4, 3, 2, 2, NaN, 3, 3, 3, 3, NaN, 4, 3, 4\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 4,
+          "generationCompletionInformation": {
+            "total_duration": 583807604,
+            "load_duration": 0,
+            "prompt_eval_count": 293,
+            "prompt_eval_duration": 68924965,
+            "eval_count": 9,
+            "eval_duration": 514882639,
+            "tokens_per_second": 17.479711527037914
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-01-27",
+          "window_start": "2020-01-14",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:04.894907+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 2, 2, 3, NaN, 3, 3, 2, 3, NaN, 4, 3, 4, 3\nMood (Out of 5): 3, 3, 3, 3, NaN, 3, 3, 3, 3, NaN, 3, 3, 4, 3\nSleep Quality (Out of 5): 4, 3, 2, 2, NaN, 3, 3, 3, 3, NaN, 4, 3, 4, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 4,
+          "generationCompletionInformation": {
+            "total_duration": 584085347,
+            "load_duration": 0,
+            "prompt_eval_count": 293,
+            "prompt_eval_duration": 69193721,
+            "eval_count": 9,
+            "eval_duration": 514891626,
+            "tokens_per_second": 17.4794064333841
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-01-28",
+          "window_start": "2020-01-15",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:05.483351+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 2, 2, 3, NaN, 3, 3, 2, 3, NaN, 4, 3, 4, 3, 2\nMood (Out of 5): 3, 3, 3, NaN, 3, 3, 3, 3, NaN, 3, 3, 4, 3, 2\nSleep Quality (Out of 5): 3, 2, 2, NaN, 3, 3, 3, 3, NaN, 4, 3, 4, 3, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 2,
+          "generationCompletionInformation": {
+            "total_duration": 583628687,
+            "load_duration": 0,
+            "prompt_eval_count": 293,
+            "prompt_eval_duration": 68787918,
+            "eval_count": 9,
+            "eval_duration": 514840769,
+            "tokens_per_second": 17.48113308408177
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-01-29",
+          "window_start": "2020-01-16",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:06.071340+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 2, 3, NaN, 3, 3, 2, 3, NaN, 4, 3, 4, 3, 2, 3\nMood (Out of 5): 3, 3, NaN, 3, 3, 3, 3, NaN, 3, 3, 4, 3, 2, 3\nSleep Quality (Out of 5): 2, 2, NaN, 3, 3, 3, 3, NaN, 4, 3, 4, 3, 3, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 2,
+          "generationCompletionInformation": {
+            "total_duration": 583765285,
+            "load_duration": 0,
+            "prompt_eval_count": 293,
+            "prompt_eval_duration": 68860063,
+            "eval_count": 9,
+            "eval_duration": 514905222,
+            "tokens_per_second": 17.478944892114534
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-01-30",
+          "window_start": "2020-01-17",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:06.659977+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, NaN, 3, 3, 2, 3, NaN, 4, 3, 4, 3, 2, 3, NaN\nMood (Out of 5): 3, NaN, 3, 3, 3, 3, NaN, 3, 3, 4, 3, 2, 3, NaN\nSleep Quality (Out of 5): 2, NaN, 3, 3, 3, 3, NaN, 4, 3, 4, 3, 3, 3, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 583525192,
+            "load_duration": 0,
+            "prompt_eval_count": 290,
+            "prompt_eval_duration": 68865133,
+            "eval_count": 9,
+            "eval_duration": 514660059,
+            "tokens_per_second": 17.487271146487007
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-01-31",
+          "window_start": "2020-01-18",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:07.248052+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, 3, 3, 2, 3, NaN, 4, 3, 4, 3, 2, 3, NaN, NaN\nMood (Out of 5): NaN, 3, 3, 3, 3, NaN, 3, 3, 4, 3, 2, 3, NaN, NaN\nSleep Quality (Out of 5): NaN, 3, 3, 3, 3, NaN, 4, 3, 4, 3, 3, 3, NaN, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 583076909,
+            "load_duration": 0,
+            "prompt_eval_count": 287,
+            "prompt_eval_duration": 68492110,
+            "eval_count": 9,
+            "eval_duration": 514584799,
+            "tokens_per_second": 17.48982872694613
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-02-01",
+          "window_start": "2020-01-19",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:07.835583+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 3, 2, 3, NaN, 4, 3, 4, 3, 2, 3, NaN, NaN, 4\nMood (Out of 5): 3, 3, 3, 3, NaN, 3, 3, 4, 3, 2, 3, NaN, NaN, 3\nSleep Quality (Out of 5): 3, 3, 3, 3, NaN, 4, 3, 4, 3, 3, 3, NaN, NaN, 4\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 526114544,
+            "load_duration": 0,
+            "prompt_eval_count": 290,
+            "prompt_eval_duration": 68926489,
+            "eval_count": 8,
+            "eval_duration": 457188055,
+            "tokens_per_second": 17.498269940582766
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-02-02",
+          "window_start": "2020-01-20",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:08.366028+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 2, 3, NaN, 4, 3, 4, 3, 2, 3, NaN, NaN, 4, 3\nMood (Out of 5): 3, 3, 3, NaN, 3, 3, 4, 3, 2, 3, NaN, NaN, 3, 3\nSleep Quality (Out of 5): 3, 3, 3, NaN, 4, 3, 4, 3, 3, 3, NaN, NaN, 4, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 2,
+          "generationCompletionInformation": {
+            "total_duration": 583612687,
+            "load_duration": 0,
+            "prompt_eval_count": 290,
+            "prompt_eval_duration": 68568425,
+            "eval_count": 9,
+            "eval_duration": 515044262,
+            "tokens_per_second": 17.474226321931145
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-02-03",
+          "window_start": "2020-01-21",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:08.954538+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 2, 3, NaN, 4, 3, 4, 3, 2, 3, NaN, NaN, 4, 3, NaN\nMood (Out of 5): 3, 3, NaN, 3, 3, 4, 3, 2, 3, NaN, NaN, 3, 3, NaN\nSleep Quality (Out of 5): 3, 3, NaN, 4, 3, 4, 3, 3, 3, NaN, NaN, 4, 3, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 583766106,
+            "load_duration": 0,
+            "prompt_eval_count": 287,
+            "prompt_eval_duration": 68771036,
+            "eval_count": 9,
+            "eval_duration": 514995070,
+            "tokens_per_second": 17.47589544886323
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-02-04",
+          "window_start": "2020-01-22",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:09.543144+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, NaN, 4, 3, 4, 3, 2, 3, NaN, NaN, 4, 3, NaN, 3\nMood (Out of 5): 3, NaN, 3, 3, 4, 3, 2, 3, NaN, NaN, 3, 3, NaN, 3\nSleep Quality (Out of 5): 3, NaN, 4, 3, 4, 3, 3, 3, NaN, NaN, 4, 3, NaN, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 583309026,
+            "load_duration": 0,
+            "prompt_eval_count": 287,
+            "prompt_eval_duration": 68416999,
+            "eval_count": 9,
+            "eval_duration": 514892027,
+            "tokens_per_second": 17.47939282035144
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-02-05",
+          "window_start": "2020-01-23",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:10.131002+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, 4, 3, 4, 3, 2, 3, NaN, NaN, 4, 3, NaN, 3, NaN\nMood (Out of 5): NaN, 3, 3, 4, 3, 2, 3, NaN, NaN, 3, 3, NaN, 3, NaN\nSleep Quality (Out of 5): NaN, 4, 3, 4, 3, 3, 3, NaN, NaN, 4, 3, NaN, 3, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 583076007,
+            "load_duration": 0,
+            "prompt_eval_count": 284,
+            "prompt_eval_duration": 68300741,
+            "eval_count": 9,
+            "eval_duration": 514775266,
+            "tokens_per_second": 17.48335748516713
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-02-06",
+          "window_start": "2020-01-24",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:10.719214+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 4, 3, 4, 3, 2, 3, NaN, NaN, 4, 3, NaN, 3, NaN, NaN\nMood (Out of 5): 3, 3, 4, 3, 2, 3, NaN, NaN, 3, 3, NaN, 3, NaN, NaN\nSleep Quality (Out of 5): 4, 3, 4, 3, 3, 3, NaN, NaN, 4, 3, NaN, 3, NaN, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 583052123,
+            "load_duration": 0,
+            "prompt_eval_count": 284,
+            "prompt_eval_duration": 68346407,
+            "eval_count": 9,
+            "eval_duration": 514705716,
+            "tokens_per_second": 17.485719937098967
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-02-07",
+          "window_start": "2020-01-25",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:11.307113+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 4, 3, 2, 3, NaN, NaN, 4, 3, NaN, 3, NaN, NaN, 3\nMood (Out of 5): 3, 4, 3, 2, 3, NaN, NaN, 3, 3, NaN, 3, NaN, NaN, 3\nSleep Quality (Out of 5): 3, 4, 3, 3, 3, NaN, NaN, 4, 3, NaN, 3, NaN, NaN, 4\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 582720097,
+            "load_duration": 0,
+            "prompt_eval_count": 284,
+            "prompt_eval_duration": 68199510,
+            "eval_count": 9,
+            "eval_duration": 514520587,
+            "tokens_per_second": 17.492011451817767
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-02-08",
+          "window_start": "2020-01-26",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:11.894459+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 4, 3, 2, 3, NaN, NaN, 4, 3, NaN, 3, NaN, NaN, 3, NaN\nMood (Out of 5): 4, 3, 2, 3, NaN, NaN, 3, 3, NaN, 3, NaN, NaN, 3, NaN\nSleep Quality (Out of 5): 4, 3, 3, 3, NaN, NaN, 4, 3, NaN, 3, NaN, NaN, 4, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 582398111,
+            "load_duration": 0,
+            "prompt_eval_count": 281,
+            "prompt_eval_duration": 68140208,
+            "eval_count": 9,
+            "eval_duration": 514257903,
+            "tokens_per_second": 17.50094640742935
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-02-09",
+          "window_start": "2020-01-27",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:12.481720+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 2, 3, NaN, NaN, 4, 3, NaN, 3, NaN, NaN, 3, NaN, NaN\nMood (Out of 5): 3, 2, 3, NaN, NaN, 3, 3, NaN, 3, NaN, NaN, 3, NaN, NaN\nSleep Quality (Out of 5): 3, 3, 3, NaN, NaN, 4, 3, NaN, 3, NaN, NaN, 4, NaN, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 581721097,
+            "load_duration": 0,
+            "prompt_eval_count": 278,
+            "prompt_eval_duration": 67595884,
+            "eval_count": 9,
+            "eval_duration": 514125213,
+            "tokens_per_second": 17.505463207072864
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-02-10",
+          "window_start": "2020-01-28",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:13.068411+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 2, 3, NaN, NaN, 4, 3, NaN, 3, NaN, NaN, 3, NaN, NaN, 1\nMood (Out of 5): 2, 3, NaN, NaN, 3, 3, NaN, 3, NaN, NaN, 3, NaN, NaN, 3\nSleep Quality (Out of 5): 3, 3, NaN, NaN, 4, 3, NaN, 3, NaN, NaN, 4, NaN, NaN, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 2,
+          "generationCompletionInformation": {
+            "total_duration": 582298484,
+            "load_duration": 0,
+            "prompt_eval_count": 278,
+            "prompt_eval_duration": 68055920,
+            "eval_count": 9,
+            "eval_duration": 514242564,
+            "tokens_per_second": 17.501468431539635
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-02-11",
+          "window_start": "2020-01-29",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:13.655628+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, NaN, NaN, 4, 3, NaN, 3, NaN, NaN, 3, NaN, NaN, 1, 4\nMood (Out of 5): 3, NaN, NaN, 3, 3, NaN, 3, NaN, NaN, 3, NaN, NaN, 3, 4\nSleep Quality (Out of 5): 3, NaN, NaN, 4, 3, NaN, 3, NaN, NaN, 4, NaN, NaN, 3, 4\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 4,
+          "generationCompletionInformation": {
+            "total_duration": 582216581,
+            "load_duration": 0,
+            "prompt_eval_count": 278,
+            "prompt_eval_duration": 68065939,
+            "eval_count": 9,
+            "eval_duration": 514150642,
+            "tokens_per_second": 17.504597417190425
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-02-12",
+          "window_start": "2020-01-30",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:14.242641+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, NaN, 4, 3, NaN, 3, NaN, NaN, 3, NaN, NaN, 1, 4, 3\nMood (Out of 5): NaN, NaN, 3, 3, NaN, 3, NaN, NaN, 3, NaN, NaN, 3, 4, 3\nSleep Quality (Out of 5): NaN, NaN, 4, 3, NaN, 3, NaN, NaN, 4, NaN, NaN, 3, 4, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 582771945,
+            "load_duration": 0,
+            "prompt_eval_count": 278,
+            "prompt_eval_duration": 67976581,
+            "eval_count": 9,
+            "eval_duration": 514795364,
+            "tokens_per_second": 17.48267492168014
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-02-13",
+          "window_start": "2020-01-31",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:14.830499+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, 4, 3, NaN, 3, NaN, NaN, 3, NaN, NaN, 1, 4, 3, 3\nMood (Out of 5): NaN, 3, 3, NaN, 3, NaN, NaN, 3, NaN, NaN, 3, 4, 3, 3\nSleep Quality (Out of 5): NaN, 4, 3, NaN, 3, NaN, NaN, 4, NaN, NaN, 3, 4, 3, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 582871552,
+            "load_duration": 0,
+            "prompt_eval_count": 281,
+            "prompt_eval_duration": 68235959,
+            "eval_count": 9,
+            "eval_duration": 514635593,
+            "tokens_per_second": 17.488102498965713
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-02-14",
+          "window_start": "2020-02-01",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:15.418384+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 4, 3, NaN, 3, NaN, NaN, 3, NaN, NaN, 1, 4, 3, 3, NaN\nMood (Out of 5): 3, 3, NaN, 3, NaN, NaN, 3, NaN, NaN, 3, 4, 3, 3, NaN\nSleep Quality (Out of 5): 4, 3, NaN, 3, NaN, NaN, 4, NaN, NaN, 3, 4, 3, 3, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 582534218,
+            "load_duration": 0,
+            "prompt_eval_count": 281,
+            "prompt_eval_duration": 68109390,
+            "eval_count": 9,
+            "eval_duration": 514424828,
+            "tokens_per_second": 17.49526754956703
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-02-15",
+          "window_start": "2020-02-02",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:16.005860+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, NaN, 3, NaN, NaN, 3, NaN, NaN, 1, 4, 3, 3, NaN, NaN\nMood (Out of 5): 3, NaN, 3, NaN, NaN, 3, NaN, NaN, 3, 4, 3, 3, NaN, NaN\nSleep Quality (Out of 5): 3, NaN, 3, NaN, NaN, 4, NaN, NaN, 3, 4, 3, 3, NaN, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 581947805,
+            "load_duration": 0,
+            "prompt_eval_count": 278,
+            "prompt_eval_duration": 67758240,
+            "eval_count": 9,
+            "eval_duration": 514189565,
+            "tokens_per_second": 17.50327235831789
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-02-16",
+          "window_start": "2020-02-03",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:16.592820+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, 3, NaN, NaN, 3, NaN, NaN, 1, 4, 3, 3, NaN, NaN, 2\nMood (Out of 5): NaN, 3, NaN, NaN, 3, NaN, NaN, 3, 4, 3, 3, NaN, NaN, 3\nSleep Quality (Out of 5): NaN, 3, NaN, NaN, 4, NaN, NaN, 3, 4, 3, 3, NaN, NaN, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 582042763,
+            "load_duration": 0,
+            "prompt_eval_count": 278,
+            "prompt_eval_duration": 67975869,
+            "eval_count": 9,
+            "eval_duration": 514066894,
+            "tokens_per_second": 17.507449137543563
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-02-17",
+          "window_start": "2020-02-04",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:17.179906+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, NaN, NaN, 3, NaN, NaN, 1, 4, 3, 3, NaN, NaN, 2, 2\nMood (Out of 5): 3, NaN, NaN, 3, NaN, NaN, 3, 4, 3, 3, NaN, NaN, 3, 2\nSleep Quality (Out of 5): 3, NaN, NaN, 4, NaN, NaN, 3, 4, 3, 3, NaN, NaN, 3, 2\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 2,
+          "generationCompletionInformation": {
+            "total_duration": 582314144,
+            "load_duration": 0,
+            "prompt_eval_count": 281,
+            "prompt_eval_duration": 67882945,
+            "eval_count": 9,
+            "eval_duration": 514431199,
+            "tokens_per_second": 17.49505087851408
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-02-18",
+          "window_start": "2020-02-05",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:17.767355+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, NaN, 3, NaN, NaN, 1, 4, 3, 3, NaN, NaN, 2, 2, 1\nMood (Out of 5): NaN, NaN, 3, NaN, NaN, 3, 4, 3, 3, NaN, NaN, 3, 2, 3\nSleep Quality (Out of 5): NaN, NaN, 4, NaN, NaN, 3, 4, 3, 3, NaN, NaN, 3, 2, 4\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 2,
+          "generationCompletionInformation": {
+            "total_duration": 582676044,
+            "load_duration": 0,
+            "prompt_eval_count": 281,
+            "prompt_eval_duration": 68145078,
+            "eval_count": 9,
+            "eval_duration": 514530966,
+            "tokens_per_second": 17.49165860699626
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-02-19",
+          "window_start": "2020-02-06",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:18.355494+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, 3, NaN, NaN, 1, 4, 3, 3, NaN, NaN, 2, 2, 1, NaN\nMood (Out of 5): NaN, 3, NaN, NaN, 3, 4, 3, 3, NaN, NaN, 3, 2, 3, NaN\nSleep Quality (Out of 5): NaN, 4, NaN, NaN, 3, 4, 3, 3, NaN, NaN, 3, 2, 4, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 582760063,
+            "load_duration": 0,
+            "prompt_eval_count": 281,
+            "prompt_eval_duration": 68315178,
+            "eval_count": 9,
+            "eval_duration": 514444885,
+            "tokens_per_second": 17.49458545010123
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-02-20",
+          "window_start": "2020-02-07",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:18.943593+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, NaN, NaN, 1, 4, 3, 3, NaN, NaN, 2, 2, 1, NaN, 3\nMood (Out of 5): 3, NaN, NaN, 3, 4, 3, 3, NaN, NaN, 3, 2, 3, NaN, 4\nSleep Quality (Out of 5): 4, NaN, NaN, 3, 4, 3, 3, NaN, NaN, 3, 2, 4, NaN, 2\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 583086166,
+            "load_duration": 0,
+            "prompt_eval_count": 284,
+            "prompt_eval_duration": 68313284,
+            "eval_count": 9,
+            "eval_duration": 514772882,
+            "tokens_per_second": 17.48343845354309
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-02-21",
+          "window_start": "2020-02-08",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:19.531924+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, NaN, 1, 4, 3, 3, NaN, NaN, 2, 2, 1, NaN, 3, NaN\nMood (Out of 5): NaN, NaN, 3, 4, 3, 3, NaN, NaN, 3, 2, 3, NaN, 4, NaN\nSleep Quality (Out of 5): NaN, NaN, 3, 4, 3, 3, NaN, NaN, 3, 2, 4, NaN, 2, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 582873496,
+            "load_duration": 0,
+            "prompt_eval_count": 281,
+            "prompt_eval_duration": 68253241,
+            "eval_count": 9,
+            "eval_duration": 514620255,
+            "tokens_per_second": 17.488623723137366
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-02-22",
+          "window_start": "2020-02-09",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:20.120047+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, 1, 4, 3, 3, NaN, NaN, 2, 2, 1, NaN, 3, NaN, 2\nMood (Out of 5): NaN, 3, 4, 3, 3, NaN, NaN, 3, 2, 3, NaN, 4, NaN, 3\nSleep Quality (Out of 5): NaN, 3, 4, 3, 3, NaN, NaN, 3, 2, 4, NaN, 2, NaN, 2\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 582912269,
+            "load_duration": 0,
+            "prompt_eval_count": 284,
+            "prompt_eval_duration": 68220870,
+            "eval_count": 9,
+            "eval_duration": 514691399,
+            "tokens_per_second": 17.486206331573065
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-02-23",
+          "window_start": "2020-02-10",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:20.708293+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 1, 4, 3, 3, NaN, NaN, 2, 2, 1, NaN, 3, NaN, 2, NaN\nMood (Out of 5): 3, 4, 3, 3, NaN, NaN, 3, 2, 3, NaN, 4, NaN, 3, NaN\nSleep Quality (Out of 5): 3, 4, 3, 3, NaN, NaN, 3, 2, 4, NaN, 2, NaN, 2, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 582962844,
+            "load_duration": 0,
+            "prompt_eval_count": 284,
+            "prompt_eval_duration": 68292235,
+            "eval_count": 9,
+            "eval_duration": 514670609,
+            "tokens_per_second": 17.486912682826233
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-02-24",
+          "window_start": "2020-02-11",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:21.296531+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 4, 3, 3, NaN, NaN, 2, 2, 1, NaN, 3, NaN, 2, NaN, NaN\nMood (Out of 5): 4, 3, 3, NaN, NaN, 3, 2, 3, NaN, 4, NaN, 3, NaN, NaN\nSleep Quality (Out of 5): 4, 3, 3, NaN, NaN, 3, 2, 4, NaN, 2, NaN, 2, NaN, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 582493341,
+            "load_duration": 0,
+            "prompt_eval_count": 281,
+            "prompt_eval_duration": 68218035,
+            "eval_count": 9,
+            "eval_duration": 514275306,
+            "tokens_per_second": 17.500354178001306
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-02-25",
+          "window_start": "2020-02-12",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:21.884540+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 3, NaN, NaN, 2, 2, 1, NaN, 3, NaN, 2, NaN, NaN, NaN\nMood (Out of 5): 3, 3, NaN, NaN, 3, 2, 3, NaN, 4, NaN, 3, NaN, NaN, NaN\nSleep Quality (Out of 5): 3, 3, NaN, NaN, 3, 2, 4, NaN, 2, NaN, 2, NaN, NaN, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 581872522,
+            "load_duration": 0,
+            "prompt_eval_count": 278,
+            "prompt_eval_duration": 67823582,
+            "eval_count": 9,
+            "eval_duration": 514048940,
+            "tokens_per_second": 17.508060613839607
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-02-26",
+          "window_start": "2020-02-13",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:22.472141+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, NaN, NaN, 2, 2, 1, NaN, 3, NaN, 2, NaN, NaN, NaN, NaN\nMood (Out of 5): 3, NaN, NaN, 3, 2, 3, NaN, 4, NaN, 3, NaN, NaN, NaN, NaN\nSleep Quality (Out of 5): 3, NaN, NaN, 3, 2, 4, NaN, 2, NaN, 2, NaN, NaN, NaN, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 582201743,
+            "load_duration": 0,
+            "prompt_eval_count": 275,
+            "prompt_eval_duration": 68021846,
+            "eval_count": 9,
+            "eval_duration": 514179897,
+            "tokens_per_second": 17.503601468106403
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-02-27",
+          "window_start": "2020-02-14",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:23.059780+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, NaN, 2, 2, 1, NaN, 3, NaN, 2, NaN, NaN, NaN, NaN, 2\nMood (Out of 5): NaN, NaN, 3, 2, 3, NaN, 4, NaN, 3, NaN, NaN, NaN, NaN, 3\nSleep Quality (Out of 5): NaN, NaN, 3, 2, 4, NaN, 2, NaN, 2, NaN, NaN, NaN, NaN, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 2,
+          "generationCompletionInformation": {
+            "total_duration": 582137291,
+            "load_duration": 0,
+            "prompt_eval_count": 275,
+            "prompt_eval_duration": 67788297,
+            "eval_count": 9,
+            "eval_duration": 514348994,
+            "tokens_per_second": 17.497846996858325
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-02-28",
+          "window_start": "2020-02-15",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:23.647488+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, 2, 2, 1, NaN, 3, NaN, 2, NaN, NaN, NaN, NaN, 2, 3\nMood (Out of 5): NaN, 3, 2, 3, NaN, 4, NaN, 3, NaN, NaN, NaN, NaN, 3, 3\nSleep Quality (Out of 5): NaN, 3, 2, 4, NaN, 2, NaN, 2, NaN, NaN, NaN, NaN, 3, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 582438588,
+            "load_duration": 0,
+            "prompt_eval_count": 278,
+            "prompt_eval_duration": 68148734,
+            "eval_count": 9,
+            "eval_duration": 514289854,
+            "tokens_per_second": 17.4998591358561
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-02-29",
+          "window_start": "2020-02-16",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:24.235407+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 2, 2, 1, NaN, 3, NaN, 2, NaN, NaN, NaN, NaN, 2, 3, NaN\nMood (Out of 5): 3, 2, 3, NaN, 4, NaN, 3, NaN, NaN, NaN, NaN, 3, 3, NaN\nSleep Quality (Out of 5): 3, 2, 4, NaN, 2, NaN, 2, NaN, NaN, NaN, NaN, 3, 3, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 581891879,
+            "load_duration": 0,
+            "prompt_eval_count": 278,
+            "prompt_eval_duration": 67789258,
+            "eval_count": 9,
+            "eval_duration": 514102621,
+            "tokens_per_second": 17.506232476492276
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-03-01",
+          "window_start": "2020-02-17",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:24.822899+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 2, 1, NaN, 3, NaN, 2, NaN, NaN, NaN, NaN, 2, 3, NaN, NaN\nMood (Out of 5): 2, 3, NaN, 4, NaN, 3, NaN, NaN, NaN, NaN, 3, 3, NaN, NaN\nSleep Quality (Out of 5): 2, 4, NaN, 2, NaN, 2, NaN, NaN, NaN, NaN, 3, 3, NaN, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 582024189,
+            "load_duration": 0,
+            "prompt_eval_count": 275,
+            "prompt_eval_duration": 67614289,
+            "eval_count": 9,
+            "eval_duration": 514409900,
+            "tokens_per_second": 17.49577525626937
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-03-02",
+          "window_start": "2020-02-18",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:25.410371+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 1, NaN, 3, NaN, 2, NaN, NaN, NaN, NaN, 2, 3, NaN, NaN, NaN\nMood (Out of 5): 3, NaN, 4, NaN, 3, NaN, NaN, NaN, NaN, 3, 3, NaN, NaN, NaN\nSleep Quality (Out of 5): 4, NaN, 2, NaN, 2, NaN, NaN, NaN, NaN, 3, 3, NaN, NaN, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 581393852,
+            "load_duration": 0,
+            "prompt_eval_count": 272,
+            "prompt_eval_duration": 67540871,
+            "eval_count": 9,
+            "eval_duration": 513852981,
+            "tokens_per_second": 17.51473735247242
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-03-03",
+          "window_start": "2020-02-19",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:25.997436+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, 3, NaN, 2, NaN, NaN, NaN, NaN, 2, 3, NaN, NaN, NaN, NaN\nMood (Out of 5): NaN, 4, NaN, 3, NaN, NaN, NaN, NaN, 3, 3, NaN, NaN, NaN, NaN\nSleep Quality (Out of 5): NaN, 2, NaN, 2, NaN, NaN, NaN, NaN, 3, 3, NaN, NaN, NaN, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 581041669,
+            "load_duration": 0,
+            "prompt_eval_count": 269,
+            "prompt_eval_duration": 67126962,
+            "eval_count": 9,
+            "eval_duration": 513914707,
+            "tokens_per_second": 17.512633667438518
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-03-04",
+          "window_start": "2020-02-20",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:26.584048+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, NaN, 2, NaN, NaN, NaN, NaN, 2, 3, NaN, NaN, NaN, NaN, NaN\nMood (Out of 5): 4, NaN, 3, NaN, NaN, NaN, NaN, 3, 3, NaN, NaN, NaN, NaN, NaN\nSleep Quality (Out of 5): 2, NaN, 2, NaN, NaN, NaN, NaN, 3, 3, NaN, NaN, NaN, NaN, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 580681010,
+            "load_duration": 0,
+            "prompt_eval_count": 269,
+            "prompt_eval_duration": 67169221,
+            "eval_count": 9,
+            "eval_duration": 513511789,
+            "tokens_per_second": 17.526374647651952
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-03-05",
+          "window_start": "2020-02-21",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:27.170552+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, 2, NaN, NaN, NaN, NaN, 2, 3, NaN, NaN, NaN, NaN, NaN, 3\nMood (Out of 5): NaN, 3, NaN, NaN, NaN, NaN, 3, 3, NaN, NaN, NaN, NaN, NaN, 3\nSleep Quality (Out of 5): NaN, 2, NaN, NaN, NaN, NaN, 3, 3, NaN, NaN, NaN, NaN, NaN, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 581590081,
+            "load_duration": 0,
+            "prompt_eval_count": 269,
+            "prompt_eval_duration": 67716140,
+            "eval_count": 9,
+            "eval_duration": 513873941,
+            "tokens_per_second": 17.51402295762649
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-03-06",
+          "window_start": "2020-02-22",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:27.757699+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 2, NaN, NaN, NaN, NaN, 2, 3, NaN, NaN, NaN, NaN, NaN, 3, 3\nMood (Out of 5): 3, NaN, NaN, NaN, NaN, 3, 3, NaN, NaN, NaN, NaN, NaN, 3, 3\nSleep Quality (Out of 5): 2, NaN, NaN, NaN, NaN, 3, 3, NaN, NaN, NaN, NaN, NaN, 3, 2\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 2,
+          "generationCompletionInformation": {
+            "total_duration": 581525821,
+            "load_duration": 0,
+            "prompt_eval_count": 272,
+            "prompt_eval_duration": 67492540,
+            "eval_count": 9,
+            "eval_duration": 514033281,
+            "tokens_per_second": 17.50859396203181
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-03-07",
+          "window_start": "2020-02-23",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:28.344797+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, NaN, NaN, NaN, 2, 3, NaN, NaN, NaN, NaN, NaN, 3, 3, NaN\nMood (Out of 5): NaN, NaN, NaN, NaN, 3, 3, NaN, NaN, NaN, NaN, NaN, 3, 3, NaN\nSleep Quality (Out of 5): NaN, NaN, NaN, NaN, 3, 3, NaN, NaN, NaN, NaN, NaN, 3, 2, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 580870036,
+            "load_duration": 0,
+            "prompt_eval_count": 269,
+            "prompt_eval_duration": 67264791,
+            "eval_count": 9,
+            "eval_duration": 513605245,
+            "tokens_per_second": 17.523185535225597
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-03-08",
+          "window_start": "2020-02-24",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:28.931291+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, NaN, NaN, 2, 3, NaN, NaN, NaN, NaN, NaN, 3, 3, NaN, 3\nMood (Out of 5): NaN, NaN, NaN, 3, 3, NaN, NaN, NaN, NaN, NaN, 3, 3, NaN, 3\nSleep Quality (Out of 5): NaN, NaN, NaN, 3, 3, NaN, NaN, NaN, NaN, NaN, 3, 2, NaN, 2\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 581521071,
+            "load_duration": 0,
+            "prompt_eval_count": 272,
+            "prompt_eval_duration": 67662509,
+            "eval_count": 9,
+            "eval_duration": 513858562,
+            "tokens_per_second": 17.51454712551817
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-03-09",
+          "window_start": "2020-02-25",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:29.519279+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, NaN, 2, 3, NaN, NaN, NaN, NaN, NaN, 3, 3, NaN, 3, NaN\nMood (Out of 5): NaN, NaN, 3, 3, NaN, NaN, NaN, NaN, NaN, 3, 3, NaN, 3, NaN\nSleep Quality (Out of 5): NaN, NaN, 3, 3, NaN, NaN, NaN, NaN, NaN, 3, 2, NaN, 2, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 581050015,
+            "load_duration": 0,
+            "prompt_eval_count": 272,
+            "prompt_eval_duration": 67296902,
+            "eval_count": 9,
+            "eval_duration": 513753113,
+            "tokens_per_second": 17.518142026323837
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-03-10",
+          "window_start": "2020-02-26",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:30.106335+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, 2, 3, NaN, NaN, NaN, NaN, NaN, 3, 3, NaN, 3, NaN, NaN\nMood (Out of 5): NaN, 3, 3, NaN, NaN, NaN, NaN, NaN, 3, 3, NaN, 3, NaN, NaN\nSleep Quality (Out of 5): NaN, 3, 3, NaN, NaN, NaN, NaN, NaN, 3, 2, NaN, 2, NaN, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 581232088,
+            "load_duration": 0,
+            "prompt_eval_count": 272,
+            "prompt_eval_duration": 67442907,
+            "eval_count": 9,
+            "eval_duration": 513789181,
+            "tokens_per_second": 17.516912252770847
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-03-11",
+          "window_start": "2020-02-27",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:30.693492+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 2, 3, NaN, NaN, NaN, NaN, NaN, 3, 3, NaN, 3, NaN, NaN, 2\nMood (Out of 5): 3, 3, NaN, NaN, NaN, NaN, NaN, 3, 3, NaN, 3, NaN, NaN, 3\nSleep Quality (Out of 5): 3, 3, NaN, NaN, NaN, NaN, NaN, 3, 2, NaN, 2, NaN, NaN, 2\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 2,
+          "generationCompletionInformation": {
+            "total_duration": 581691091,
+            "load_duration": 0,
+            "prompt_eval_count": 275,
+            "prompt_eval_duration": 67568342,
+            "eval_count": 9,
+            "eval_duration": 514122749,
+            "tokens_per_second": 17.50554710427723
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-03-12",
+          "window_start": "2020-02-28",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:31.281075+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, NaN, NaN, NaN, NaN, NaN, 3, 3, NaN, 3, NaN, NaN, 2, NaN\nMood (Out of 5): 3, NaN, NaN, NaN, NaN, NaN, 3, 3, NaN, 3, NaN, NaN, 3, NaN\nSleep Quality (Out of 5): 3, NaN, NaN, NaN, NaN, NaN, 3, 2, NaN, 2, NaN, NaN, 2, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 581615670,
+            "load_duration": 0,
+            "prompt_eval_count": 272,
+            "prompt_eval_duration": 67442095,
+            "eval_count": 9,
+            "eval_duration": 514173575,
+            "tokens_per_second": 17.503816682916852
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-03-13",
+          "window_start": "2020-02-29",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:31.868436+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, NaN, NaN, NaN, NaN, 3, 3, NaN, 3, NaN, NaN, 2, NaN, NaN\nMood (Out of 5): NaN, NaN, NaN, NaN, NaN, 3, 3, NaN, 3, NaN, NaN, 3, NaN, NaN\nSleep Quality (Out of 5): NaN, NaN, NaN, NaN, NaN, 3, 2, NaN, 2, NaN, NaN, 2, NaN, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 581599258,
+            "load_duration": 0,
+            "prompt_eval_count": 269,
+            "prompt_eval_duration": 67702324,
+            "eval_count": 9,
+            "eval_duration": 513896934,
+            "tokens_per_second": 17.51323933759838
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-03-14",
+          "window_start": "2020-03-01",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:32.455843+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, NaN, NaN, NaN, 3, 3, NaN, 3, NaN, NaN, 2, NaN, NaN, NaN\nMood (Out of 5): NaN, NaN, NaN, NaN, 3, 3, NaN, 3, NaN, NaN, 3, NaN, NaN, NaN\nSleep Quality (Out of 5): NaN, NaN, NaN, NaN, 3, 2, NaN, 2, NaN, NaN, 2, NaN, NaN, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 581076044,
+            "load_duration": 0,
+            "prompt_eval_count": 269,
+            "prompt_eval_duration": 67194199,
+            "eval_count": 9,
+            "eval_duration": 513881845,
+            "tokens_per_second": 17.51375357500711
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-03-15",
+          "window_start": "2020-03-02",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:33.042794+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, NaN, NaN, 3, 3, NaN, 3, NaN, NaN, 2, NaN, NaN, NaN, 4\nMood (Out of 5): NaN, NaN, NaN, 3, 3, NaN, 3, NaN, NaN, 3, NaN, NaN, NaN, 4\nSleep Quality (Out of 5): NaN, NaN, NaN, 3, 2, NaN, 2, NaN, NaN, 2, NaN, NaN, NaN, 4\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 4,
+          "generationCompletionInformation": {
+            "total_duration": 581752928,
+            "load_duration": 0,
+            "prompt_eval_count": 272,
+            "prompt_eval_duration": 67658984,
+            "eval_count": 9,
+            "eval_duration": 514093944,
+            "tokens_per_second": 17.5065279508525
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-03-16",
+          "window_start": "2020-03-03",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:33.630753+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, NaN, 3, 3, NaN, 3, NaN, NaN, 2, NaN, NaN, NaN, 4, NaN\nMood (Out of 5): NaN, NaN, 3, 3, NaN, 3, NaN, NaN, 3, NaN, NaN, NaN, 4, NaN\nSleep Quality (Out of 5): NaN, NaN, 3, 2, NaN, 2, NaN, NaN, 2, NaN, NaN, NaN, 4, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 581530910,
+            "load_duration": 0,
+            "prompt_eval_count": 272,
+            "prompt_eval_duration": 67650247,
+            "eval_count": 9,
+            "eval_duration": 513880663,
+            "tokens_per_second": 17.513793859178545
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-03-17",
+          "window_start": "2020-03-04",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:34.218210+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, 3, 3, NaN, 3, NaN, NaN, 2, NaN, NaN, NaN, 4, NaN, 2\nMood (Out of 5): NaN, 3, 3, NaN, 3, NaN, NaN, 3, NaN, NaN, NaN, 4, NaN, 3\nSleep Quality (Out of 5): NaN, 3, 2, NaN, 2, NaN, NaN, 2, NaN, NaN, NaN, 4, NaN, 3\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 3,
+          "generationCompletionInformation": {
+            "total_duration": 581404462,
+            "load_duration": 0,
+            "prompt_eval_count": 275,
+            "prompt_eval_duration": 67455060,
+            "eval_count": 9,
+            "eval_duration": 513949402,
+            "tokens_per_second": 17.511451448288675
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-03-18",
+          "window_start": "2020-03-05",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:34.805956+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, 3, NaN, 3, NaN, NaN, 2, NaN, NaN, NaN, 4, NaN, 2, 3\nMood (Out of 5): 3, 3, NaN, 3, NaN, NaN, 3, NaN, NaN, NaN, 4, NaN, 3, 4\nSleep Quality (Out of 5): 3, 2, NaN, 2, NaN, NaN, 2, NaN, NaN, NaN, 4, NaN, 3, 4\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": 4,
+          "generationCompletionInformation": {
+            "total_duration": 582135508,
+            "load_duration": 0,
+            "prompt_eval_count": 278,
+            "prompt_eval_duration": 67996779,
+            "eval_count": 9,
+            "eval_duration": 514138729,
+            "tokens_per_second": 17.505003012523492
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-03-19",
+          "window_start": "2020-03-06",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:35.394429+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, NaN, 3, NaN, NaN, 2, NaN, NaN, NaN, 4, NaN, 2, 3, NaN\nMood (Out of 5): 3, NaN, 3, NaN, NaN, 3, NaN, NaN, NaN, 4, NaN, 3, 4, NaN\nSleep Quality (Out of 5): 2, NaN, 2, NaN, NaN, 2, NaN, NaN, NaN, 4, NaN, 3, 4, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 581431292,
+            "load_duration": 0,
+            "prompt_eval_count": 275,
+            "prompt_eval_duration": 67502418,
+            "eval_count": 9,
+            "eval_duration": 513928874,
+            "tokens_per_second": 17.512150912929638
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-03-20",
+          "window_start": "2020-03-07",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:35.982269+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, 3, NaN, NaN, 2, NaN, NaN, NaN, 4, NaN, 2, 3, NaN, NaN\nMood (Out of 5): NaN, 3, NaN, NaN, 3, NaN, NaN, NaN, 4, NaN, 3, 4, NaN, NaN\nSleep Quality (Out of 5): NaN, 2, NaN, NaN, 2, NaN, NaN, NaN, 4, NaN, 3, 4, NaN, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 581239511,
+            "load_duration": 0,
+            "prompt_eval_count": 272,
+            "prompt_eval_duration": 67534238,
+            "eval_count": 9,
+            "eval_duration": 513705273,
+            "tokens_per_second": 17.519773444100892
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-03-21",
+          "window_start": "2020-03-08",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:36.569894+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, NaN, NaN, 2, NaN, NaN, NaN, 4, NaN, 2, 3, NaN, NaN, NaN\nMood (Out of 5): 3, NaN, NaN, 3, NaN, NaN, NaN, 4, NaN, 3, 4, NaN, NaN, NaN\nSleep Quality (Out of 5): 2, NaN, NaN, 2, NaN, NaN, NaN, 4, NaN, 3, 4, NaN, NaN, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 581841966,
+            "load_duration": 0,
+            "prompt_eval_count": 272,
+            "prompt_eval_duration": 67678440,
+            "eval_count": 9,
+            "eval_duration": 514163526,
+            "tokens_per_second": 17.50415878391187
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-03-22",
+          "window_start": "2020-03-09",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:37.157999+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, NaN, 2, NaN, NaN, NaN, 4, NaN, 2, 3, NaN, NaN, NaN, NaN\nMood (Out of 5): NaN, NaN, 3, NaN, NaN, NaN, 4, NaN, 3, 4, NaN, NaN, NaN, NaN\nSleep Quality (Out of 5): NaN, NaN, 2, NaN, NaN, NaN, 4, NaN, 3, 4, NaN, NaN, NaN, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 581008417,
+            "load_duration": 0,
+            "prompt_eval_count": 269,
+            "prompt_eval_duration": 67175203,
+            "eval_count": 9,
+            "eval_duration": 513833214,
+            "tokens_per_second": 17.515411138836967
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-03-23",
+          "window_start": "2020-03-10",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:37.745444+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, 2, NaN, NaN, NaN, 4, NaN, 2, 3, NaN, NaN, NaN, NaN, NaN\nMood (Out of 5): NaN, 3, NaN, NaN, NaN, 4, NaN, 3, 4, NaN, NaN, NaN, NaN, NaN\nSleep Quality (Out of 5): NaN, 2, NaN, NaN, NaN, 4, NaN, 3, 4, NaN, NaN, NaN, NaN, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 580907537,
+            "load_duration": 0,
+            "prompt_eval_count": 269,
+            "prompt_eval_duration": 67457033,
+            "eval_count": 9,
+            "eval_duration": 513450504,
+            "tokens_per_second": 17.52846658029573
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-03-24",
+          "window_start": "2020-03-11",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:38.332647+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 2, NaN, NaN, NaN, 4, NaN, 2, 3, NaN, NaN, NaN, NaN, NaN, NaN\nMood (Out of 5): 3, NaN, NaN, NaN, 4, NaN, 3, 4, NaN, NaN, NaN, NaN, NaN, NaN\nSleep Quality (Out of 5): 2, NaN, NaN, NaN, 4, NaN, 3, 4, NaN, NaN, NaN, NaN, NaN, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 581019468,
+            "load_duration": 0,
+            "prompt_eval_count": 269,
+            "prompt_eval_duration": 67198757,
+            "eval_count": 9,
+            "eval_duration": 513820711,
+            "tokens_per_second": 17.51583734817571
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-03-25",
+          "window_start": "2020-03-12",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:38.920200+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, NaN, NaN, 4, NaN, 2, 3, NaN, NaN, NaN, NaN, NaN, NaN, NaN\nMood (Out of 5): NaN, NaN, NaN, 4, NaN, 3, 4, NaN, NaN, NaN, NaN, NaN, NaN, NaN\nSleep Quality (Out of 5): NaN, NaN, NaN, 4, NaN, 3, 4, NaN, NaN, NaN, NaN, NaN, NaN, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 580697492,
+            "load_duration": 0,
+            "prompt_eval_count": 266,
+            "prompt_eval_duration": 67028417,
+            "eval_count": 9,
+            "eval_duration": 513669075,
+            "tokens_per_second": 17.52100805367736
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-03-26",
+          "window_start": "2020-03-13",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:39.507883+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, NaN, 4, NaN, 2, 3, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN\nMood (Out of 5): NaN, NaN, 4, NaN, 3, 4, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN\nSleep Quality (Out of 5): NaN, NaN, 4, NaN, 3, 4, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 580940720,
+            "load_duration": 0,
+            "prompt_eval_count": 266,
+            "prompt_eval_duration": 67258791,
+            "eval_count": 9,
+            "eval_duration": 513681929,
+            "tokens_per_second": 17.520569620816854
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-03-27",
+          "window_start": "2020-03-14",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:40.095399+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, 4, NaN, 2, 3, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN\nMood (Out of 5): NaN, 4, NaN, 3, 4, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN\nSleep Quality (Out of 5): NaN, 4, NaN, 3, 4, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 580624724,
+            "load_duration": 0,
+            "prompt_eval_count": 266,
+            "prompt_eval_duration": 67018267,
+            "eval_count": 9,
+            "eval_duration": 513606457,
+            "tokens_per_second": 17.523144184302964
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-03-28",
+          "window_start": "2020-03-15",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:40.682530+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 4, NaN, 2, 3, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN\nMood (Out of 5): 4, NaN, 3, 4, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN\nSleep Quality (Out of 5): 4, NaN, 3, 4, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 580667084,
+            "load_duration": 0,
+            "prompt_eval_count": 266,
+            "prompt_eval_duration": 67104519,
+            "eval_count": 9,
+            "eval_duration": 513562565,
+            "tokens_per_second": 17.524641812629003
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-03-29",
+          "window_start": "2020-03-16",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:41.269582+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): NaN, 2, 3, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN\nMood (Out of 5): NaN, 3, 4, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN\nSleep Quality (Out of 5): NaN, 3, 4, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 580226365,
+            "load_duration": 0,
+            "prompt_eval_count": 263,
+            "prompt_eval_duration": 66707603,
+            "eval_count": 9,
+            "eval_duration": 513518762,
+            "tokens_per_second": 17.52613665944303
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-03-30",
+          "window_start": "2020-03-17",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:41.857095+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 2, 3, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN\nMood (Out of 5): 3, 4, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN\nSleep Quality (Out of 5): 3, 4, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 580657145,
+            "load_duration": 0,
+            "prompt_eval_count": 263,
+            "prompt_eval_duration": 67008919,
+            "eval_count": 9,
+            "eval_duration": 513648226,
+            "tokens_per_second": 17.521719232025536
+          }
+        }
+      }
+    ],
+    [
+      {
+        "response": {
+          "predicted_day": "2020-03-31",
+          "window_start": "2020-03-18",
+          "seed": 0,
+          "created_at": "2026-12-10T07:17:42.444433+00:00",
+          "prompt": "Given the user's profile as: 23-year-old, sex: male and height: 182 cm, The recent data from the past 2-weeks (14 days) show:\nFatigue (Out of 5): 3, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN\nMood (Out of 5): 4, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN\nSleep Quality (Out of 5): 4, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN\nWhat is the predicted stress level for today?\nScore 3 is normal, and 1-2 are scores below normal, and 4-5 are scores above normal.\nThe response should be a single discrete integer value. Use the following format to produce output:\n\"The predicted stress level is [Your response here]\"",
+          "response": "The predicted stress level is 3.",
+          "stress_ground_truth": null,
+          "generationCompletionInformation": {
+            "total_duration": 579901033,
+            "load_duration": 0,
+            "prompt_eval_count": 260,
+            "prompt_eval_duration": 66883233,
+            "eval_count": 9,
+            "eval_duration": 513017800,
+            "tokens_per_second": 17.543250935932438
+          }
+        }
+      }
+    ]
+  ]
+}
